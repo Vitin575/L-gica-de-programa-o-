@@ -1,0 +1,8 @@
+nome = input("Digite seu nome")
+data = input("Digite sua data de nascimento")
+altura = input("Digite sua altura")
+peso = input("Digite seu peso")
+print("Olá", nome, "Seja bem-vindo ao sistema python")
+print("Você nasceu no dia: ", data)
+print("Você tem ", altura, "de altura")
+print("seu peso atual é", peso)
