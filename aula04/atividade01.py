@@ -87,3 +87,30 @@ t=int(input("Fale a taxa de juros: "))
 i=int(input("Fale o tempo: "))
 js=v1*t*i
 print(f"O valor foi {v1}\nA taxa de juros foi de {t}\nE o juros simples foi {js} ")
+
+#Atividade 17
+horas = float(input("Digite a quantidade de horas:"))
+minutos = horas * 60
+print ("Minutos:", minutos)
+
+#Atividade 18
+m=float(input("Digite o valor em metros:"))
+cm=m*100
+mm=m*1000
+km=m*1000
+print("Centímetros:", cm)
+print("milimetros:", mm)
+print("quilometros:",km)
+
+#Atividade 19
+distancia = float(input("Digite a distancia percorrida:"))
+c = int(input("Digite a quantidade do combustivel gasto:"))
+m = (distancia+c)/2
+print(f"O consumo medio do veiculo foi dito {m} ")
+ 
+#atividade 20 
+numero = int(input("Digite um numero: "))
+print("O numero diigitado foi: ", numero)
+if numero < 0:
+    numero = -numero
+    print("O valor absoluto do numero é: ", numero)
