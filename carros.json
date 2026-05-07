@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "modelo": "M5",
+        "preco": 395.0,
+        "marca": "Bmw"
+    },
+    {
+        "id": 2,
+        "modelo": "G-63",
+        "preco": 265.0,
+        "marca": "Mercedes"
+    }
+]
